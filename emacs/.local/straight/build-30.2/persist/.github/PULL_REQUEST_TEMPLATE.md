@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/persist/.github/PULL_REQUEST_TEMPLATE.md

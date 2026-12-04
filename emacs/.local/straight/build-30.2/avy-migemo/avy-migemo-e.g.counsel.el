@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/avy-migemo/avy-migemo-e.g.counsel.el

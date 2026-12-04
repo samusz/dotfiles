@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/ammonite-term-repl/ammonite-term-repl.el

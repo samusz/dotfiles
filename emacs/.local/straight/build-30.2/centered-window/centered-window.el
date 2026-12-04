@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/centered-window-mode/centered-window.el

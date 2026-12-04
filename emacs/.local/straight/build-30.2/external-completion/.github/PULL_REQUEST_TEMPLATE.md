@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/external-completion/.github/PULL_REQUEST_TEMPLATE.md

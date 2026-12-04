@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/undo-fu/undo-fu.el

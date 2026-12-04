@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/merlin/emacs/merlin-imenu.el

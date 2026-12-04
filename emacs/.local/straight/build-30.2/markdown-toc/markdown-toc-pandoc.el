@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/markdown-toc/markdown-toc-pandoc.el

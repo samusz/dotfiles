@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/evil-collection/modes/agent-shell-manager/evil-collection-agent-shell-manager.el

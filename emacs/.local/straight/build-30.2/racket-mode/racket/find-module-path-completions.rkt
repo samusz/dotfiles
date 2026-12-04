@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/racket-mode/racket/find-module-path-completions.rkt

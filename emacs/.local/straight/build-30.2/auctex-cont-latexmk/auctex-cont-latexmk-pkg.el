@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/auctex-cont-latexmk/auctex-cont-latexmk-pkg.el

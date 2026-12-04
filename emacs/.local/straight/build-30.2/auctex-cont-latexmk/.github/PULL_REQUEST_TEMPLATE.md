@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/auctex-cont-latexmk/.github/PULL_REQUEST_TEMPLATE.md

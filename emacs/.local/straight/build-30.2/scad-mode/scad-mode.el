@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/emacs-scad-mode/scad-mode.el

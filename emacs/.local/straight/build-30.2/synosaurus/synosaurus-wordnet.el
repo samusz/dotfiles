@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/synosaurus/synosaurus-wordnet.el

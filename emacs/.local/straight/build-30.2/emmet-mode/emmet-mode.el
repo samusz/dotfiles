@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/emmet-mode/emmet-mode.el

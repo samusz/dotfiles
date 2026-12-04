@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/evil-collection/modes/emcp/evil-collection-emcp.el

@@ -1,0 +1,1 @@
+/home/smuszlak/.emacs.d/.local/straight/repos/auctex/style/german-de-1901.el
