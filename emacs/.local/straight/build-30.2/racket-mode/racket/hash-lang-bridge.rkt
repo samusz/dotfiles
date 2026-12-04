@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/racket-mode/racket/hash-lang-bridge.rkt

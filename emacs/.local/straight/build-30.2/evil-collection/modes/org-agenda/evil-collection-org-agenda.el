@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/evil-collection/modes/org-agenda/evil-collection-org-agenda.el

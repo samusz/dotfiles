@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/evil-exchange/evil-exchange.el

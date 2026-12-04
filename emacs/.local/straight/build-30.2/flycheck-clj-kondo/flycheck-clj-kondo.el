@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/flycheck-clj-kondo/flycheck-clj-kondo.el

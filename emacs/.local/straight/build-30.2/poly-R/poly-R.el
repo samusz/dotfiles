@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/poly-R/poly-R.el

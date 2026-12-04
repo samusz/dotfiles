@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/git-link/git-link-transient.el

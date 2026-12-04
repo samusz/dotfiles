@@ -4,19 +4,18 @@
 .DS_Store
 
 # Emacs caches & downloaded packages
-emacs/eln-cache/
-emacs/elpa/
-emacs/straight/
-emacs/elpaca/
-emacs/quelpa/
-emacs/auto-save-list/
-emacs/transient/
-emacs/.cache/
-emacs/places
-emacs/recentf
-emacs/history
-doom.d/.local/
+.local/
+eln-cache/
+elpa/
+straight/
+elpaca/
+quelpa/
+auto-save-list/
+transient/
+.cache/
+places
+recentf
+history
 
 # Neovim caches & state
 nvim/.netrwhist
-nvim/plugin/packer_compiled.lua

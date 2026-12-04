@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/emacs-oauth2-auto/oauth2-auto.el

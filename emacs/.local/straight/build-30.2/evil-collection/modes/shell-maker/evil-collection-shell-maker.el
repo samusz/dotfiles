@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/evil-collection/modes/shell-maker/evil-collection-shell-maker.el

@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/quarto-emacs/quarto-mode.el

@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/ghostel/etc/shell/bootstrap/fish/vendor_conf.d/integration.fish

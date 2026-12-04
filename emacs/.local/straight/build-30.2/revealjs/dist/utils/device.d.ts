@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/reveal.js/dist/utils/device.d.ts

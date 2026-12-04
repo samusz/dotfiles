@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/ESS/etc/ESSR/R/mpi.R

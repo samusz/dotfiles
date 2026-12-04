@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/reveal.js/js/controllers/autoanimate.js

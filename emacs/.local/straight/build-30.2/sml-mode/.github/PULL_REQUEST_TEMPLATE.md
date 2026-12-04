@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/sml-mode/.github/PULL_REQUEST_TEMPLATE.md

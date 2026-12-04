@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/tla-tools/tla-pcal-mode.el

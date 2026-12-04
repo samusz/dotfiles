@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/lua-mode/lua-mode.el

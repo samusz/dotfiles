@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/adaptive-wrap/adaptive-wrap-pkg.el

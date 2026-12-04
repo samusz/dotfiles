@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/ghostel/vendor/stb/stb_image.h

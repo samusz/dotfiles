@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/xref/.github/PULL_REQUEST_TEMPLATE.md

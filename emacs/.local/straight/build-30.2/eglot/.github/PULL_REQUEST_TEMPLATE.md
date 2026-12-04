@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/eglot/.github/PULL_REQUEST_TEMPLATE.md

@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/org-re-reveal/ox-re-reveal.el

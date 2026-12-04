@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/auctex/style/german-switzerland-1901.el

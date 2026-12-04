@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/otp/lib/tools/emacs/erlang-skels.el

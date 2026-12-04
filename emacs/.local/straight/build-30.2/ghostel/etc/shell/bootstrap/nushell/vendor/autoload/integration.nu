@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/ghostel/etc/shell/bootstrap/nushell/vendor/autoload/integration.nu

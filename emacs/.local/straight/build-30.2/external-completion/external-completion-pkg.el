@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/external-completion/external-completion-pkg.el

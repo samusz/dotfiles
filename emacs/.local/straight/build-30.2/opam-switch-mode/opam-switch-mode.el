@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/opam-switch-mode/opam-switch-mode.el

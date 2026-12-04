@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/ssh-deploy/ssh-deploy-diff-mode.el

@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/parseclj/parseclj-parser.el

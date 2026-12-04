@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/org-tree-slide/org-tree-slide-compt.el

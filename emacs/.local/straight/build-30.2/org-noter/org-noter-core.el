@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/org-noter/org-noter-core.el

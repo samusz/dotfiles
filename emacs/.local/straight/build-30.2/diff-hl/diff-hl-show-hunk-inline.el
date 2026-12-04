@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/diff-hl/diff-hl-show-hunk-inline.el

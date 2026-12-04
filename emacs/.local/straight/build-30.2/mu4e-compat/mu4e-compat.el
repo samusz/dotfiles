@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/mu4e-compat/mu4e-compat.el

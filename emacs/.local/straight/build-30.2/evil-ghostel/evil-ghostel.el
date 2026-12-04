@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/ghostel/extensions/evil-ghostel/evil-ghostel.el

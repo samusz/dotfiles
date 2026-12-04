@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/emacs-ipython-notebook/lisp/ein-output-area.el

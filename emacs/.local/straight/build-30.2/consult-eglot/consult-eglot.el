@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/consult-eglot/consult-eglot.el

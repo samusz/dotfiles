@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/ghostel/src/fixed_array_list.zig

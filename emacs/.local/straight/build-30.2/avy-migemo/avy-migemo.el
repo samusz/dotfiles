@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/avy-migemo/avy-migemo.el

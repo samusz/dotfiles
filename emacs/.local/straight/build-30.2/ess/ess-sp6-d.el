@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/ESS/lisp/ess-sp6-d.el

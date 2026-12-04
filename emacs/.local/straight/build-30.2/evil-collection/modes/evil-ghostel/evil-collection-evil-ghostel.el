@@ -1,1 +1,0 @@
-/home/smuszlak/.emacs.d/.local/straight/repos/evil-collection/modes/evil-ghostel/evil-collection-evil-ghostel.el
