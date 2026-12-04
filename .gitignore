@@ -1,3 +1,8 @@
 *.bak*
 *.old
+*.elc
 .DS_Store
+emacs/eln-cache/
+emacs/auto-save-list/
+emacs/transient/
+nvim/.netrwhist

@@ -48,6 +48,7 @@ spawn-at-startup "/home/smuszlak/.local/bin/niri-idle"
 spawn-at-startup "mako"
 spawn-at-startup "blueman-applet"
 spawn-at-startup "ghostty"
+spawn-at-startup "swaybg" "-i" "/home/smuszlak/dotfiles/wallpapers/HouseInTheWoods-AoT.png" "-m" "fill"
 
 binds {
     Mod+Shift+N { spawn "/home/smuszlak/.local/bin/niri-notify" "toggle"; }
