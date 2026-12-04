@@ -1,0 +1,75 @@
+{
+  "pulseaudio" : {
+    "format" : "{icon} {volume}%",
+    "format-bluetooth" : "󰂯 {icon} {volume}%",
+    "format-muted" : " Muted",
+    "format-icons" : [ "", "" ],
+    "scroll-step" : 5,
+    "on-click" : "pavucontrol",
+    "on-click-right" : "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+  },
+  "custom/layout" : {
+    "exec" : "~/.local/bin/waybar-layout.clj",
+    "return-type" : "json",
+    "interval" : 1,
+    "format" : "{text}",
+    "on-click" : "~/.local/bin/waybar-layout.clj next"
+  },
+  "modules-center" : [ "clock", "custom/gcal", "custom/gmail" ],
+  "custom/keylocks" : {
+    "exec" : "~/.local/bin/waybar-keylocks",
+    "return-type" : "json",
+    "interval" : 1,
+    "format" : "{text}"
+  },
+  "battery" : {
+    "format" : "{icon} {capacity}%",
+    "format-icons" : [ "", "", "", "", "" ]
+  },
+  "modules-left" : [ "niri/workspaces", "niri/window" ],
+  "custom/gcal" : {
+    "format" : " GCal",
+    "tooltip" : "Open Google Calendar",
+    "on-click" : "xdg-open https://calendar.google.com/calendar/u/0/r"
+  },
+  "custom/backlight" : {
+    "exec" : "~/.local/bin/waybar-brightness.clj status",
+    "return-type" : "json",
+    "interval" : 2,
+    "format" : "{text}"
+  },
+  "layer" : "top",
+  "position" : "top",
+  "custom/dnd" : {
+    "exec" : "~/.local/bin/waybar-dnd.clj status",
+    "return-type" : "json",
+    "interval" : 2,
+    "format" : "{text}",
+    "on-click" : "~/.local/bin/waybar-dnd.clj list",
+    "on-click-right" : "~/.local/bin/waybar-dnd.clj toggle"
+  },
+  "tray" : {
+    "icon-size" : 16,
+    "spacing" : 8
+  },
+  "clock" : {
+    "locale" : "fr_FR.UTF-8",
+    "format" : "{:%a %d %b %Y  %H:%M}",
+    "tooltip-format" : "<tt>{calendar}</tt>",
+    "on-click" : "xdg-open https://calendar.google.com/calendar/u/0/r"
+  },
+  "custom/wifi" : {
+    "exec" : "~/.local/bin/waybar-wifi-label.clj",
+    "return-type" : "json",
+    "interval" : 5,
+    "format" : "{text}",
+    "on-click" : "nm-connection-editor"
+  },
+  "modules-right" : [ "custom/dnd", "custom/keylocks", "custom/backlight", "custom/layout", "custom/wifi", "pulseaudio", "battery", "tray" ],
+  "custom/gmail" : {
+    "format" : " Gmail",
+    "tooltip" : "Open Gmail",
+    "on-click" : "xdg-open https://mail.google.com/mail/u/0/#inbox"
+  },
+  "height" : 30
+}

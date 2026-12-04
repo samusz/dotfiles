@@ -1,0 +1,125 @@
+input {
+    keyboard {
+        xkb {
+            layout "us,fr"
+            options "grp:alt_shift_toggle"
+        }
+    }
+    touchpad {
+        tap
+        natural-scroll
+    }
+    focus-follows-mouse max-scroll-amount="0%"
+}
+
+output "Philips Consumer Electronics Company 220S4L AU51450001187" {
+    mode "1680x1050@59.883"
+    scale 1.0
+    position x=0 y=0
+}
+
+output "Dell Inc. DELL P2719HC GHZDPS2" {
+    mode "1920x1080@60.000"
+    scale 1.0
+    position x=1680 y=0
+}
+
+output "eDP-1" {
+    mode "1920x1080@59.999"
+    scale 1.0
+    position x=1680 y=1080
+}
+
+layout {
+    gaps 8
+    center-focused-column "never"
+    default-column-width { proportion 0.5; }
+    tab-indicator {
+        width 4
+        gap 4
+        length total-proportion=0.5
+        position "top"
+    }
+}
+
+spawn-at-startup "sh" "-c" "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP && systemctl --user restart xdg-desktop-portal-wlr xdg-desktop-portal"
+spawn-at-startup "waybar"
+spawn-at-startup "/home/smuszlak/.local/bin/niri-idle"
+spawn-at-startup "mako"
+spawn-at-startup "blueman-applet"
+spawn-at-startup "ghostty"
+
+binds {
+    Mod+Shift+N { spawn "/home/smuszlak/.local/bin/niri-notify" "toggle"; }
+    Mod+Shift+Slash { show-hotkey-overlay; }
+
+    Mod+Return { spawn "ghostty"; }
+    Mod+D { spawn "wofi" "--show" "drun"; }
+
+    XF86MonBrightnessDown allow-when-locked=true { spawn "/home/smuszlak/.local/bin/waybar-brightness.clj" "down"; }
+    XF86MonBrightnessUp   allow-when-locked=true { spawn "/home/smuszlak/.local/bin/waybar-brightness.clj" "up"; }
+    Mod+F6 allow-when-locked=true { spawn "/home/smuszlak/.local/bin/waybar-brightness.clj" "down"; }
+    Mod+F7 allow-when-locked=true { spawn "/home/smuszlak/.local/bin/waybar-brightness.clj" "up"; }
+
+    Alt+Space { switch-layout "next"; }
+    Mod+Space { toggle-overview; }
+
+    // Screenshot keys (Print and Sys_Req aliases + screenshot app shortcut)
+    Print { screenshot; }
+    Sys_Req { screenshot; }
+    Ctrl+Print { screenshot-screen; }
+    Ctrl+Sys_Req { screenshot-screen; }
+    Alt+Print { screenshot-window; }
+    Alt+Sys_Req { screenshot-window; }
+    Mod+Print { spawn "sh" "-c" "command -v flameshot >/dev/null 2>&1 && exec flameshot gui || niri msg action screenshot"; }
+    F10 { spawn "niri msg action screenshot"; }
+
+    Mod+Q { close-window; }
+    Mod+W { toggle-column-tabbed-display; }
+    Mod+R { switch-preset-column-width; }
+    Mod+F { maximize-column; }
+    Mod+Shift+F { fullscreen-window; }
+
+    Mod+Left  { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up    { focus-window-or-workspace-up; }
+    Mod+Down  { focus-window-or-workspace-down; }
+    Mod+Shift+Left  { move-column-left; }
+    Mod+Shift+Right { move-column-right; }
+    Mod+BracketLeft  { consume-or-expel-window-left; }
+    Mod+BracketRight { consume-or-expel-window-right; }
+
+    Mod+Ctrl+Left  { focus-monitor-left; }
+    Mod+Ctrl+Right { focus-monitor-right; }
+    Mod+Shift+Ctrl+Left  { move-column-to-monitor-left; }
+    Mod+Shift+Ctrl+Right { move-column-to-monitor-right; }
+
+    Mod+Tab { toggle-overview; }
+    Mod+1 { focus-workspace 1; }
+    Mod+2 { focus-workspace 2; }
+    Mod+3 { focus-workspace 3; }
+    Mod+4 { focus-workspace 4; }
+
+    Mod+Shift+T { spawn "/home/smuszlak/.local/bin/niri-theme-toggle"; }
+    Mod+Shift+E { quit; }
+
+    Mod+C { center-visible-columns; }
+    Mod+Minus { set-column-width "-10%"; }
+    Mod+Equal { set-column-width "+10%"; }
+
+    Mod+Shift+1 { move-column-to-workspace 1; }
+    Mod+Shift+2 { move-column-to-workspace 2; }
+    Mod+Shift+3 { move-column-to-workspace 3; }
+    Mod+Shift+4 { move-column-to-workspace 4; }
+}
+
+switch-events {
+    lid-close { spawn "/home/smuszlak/.local/bin/niri-lid-close"; }
+}
+
+cursor {
+    hide-when-typing
+}
+
+
+

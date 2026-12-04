@@ -1,0 +1,47 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", sans-serif;
+  font-size: 13px;
+  min-height: 0;
+}
+
+window#waybar {
+  background-color: rgba(28, 30, 34, 0.92);
+  color: #aeb5bf;
+  border-bottom: 1px solid #343942;
+}
+
+#clock,
+#custom-gcal,
+#custom-gmail,
+#custom-backlight,
+#custom-keylocks,
+#language,
+#custom-wifi,
+#pulseaudio,
+#battery,
+#tray {
+  background-color: #282c32;
+  color: #aeb5bf;
+  padding: 2px 10px;
+  margin: 4px 3px;
+  border-radius: 6px;
+}
+
+#clock {
+  color: #b8bfc9;
+  font-weight: 500;
+}
+
+#custom-gcal:hover,
+#custom-gmail:hover,
+#custom-backlight:hover,
+#custom-wifi:hover,
+#pulseaudio:hover {
+  background-color: #343942;
+  color: #d6dce5;
+}
+
+#battery.warning,
+#battery.critical {
+  color: #cfa06e;
+}

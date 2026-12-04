@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+mode="${1:-interactive}"
+case "$mode" in
+  interactive)
+    niri msg action screenshot
+    /home/smuszlak/.local/bin/niri-notify send "Capture interactive" "Sélection de zone / fenêtre / écran..."
+    ;;
+  screen)
+    niri msg action screenshot-screen
+    /home/smuszlak/.local/bin/niri-notify send "Capture plein écran" "Enregistré dans ~/Pictures/Screenshots"
+    ;;
+  window)
+    niri msg action screenshot-window
+    /home/smuszlak/.local/bin/niri-notify send "Capture fenêtre" "Enregistré dans ~/Pictures/Screenshots"
+    ;;
+esac
