@@ -1,4 +1,9 @@
 {
+  "niri/language" : {
+    "format" : "{}",
+    "format-en" : "🇺🇸",
+    "format-fr" : "🇫🇷"
+  },
   "pulseaudio" : {
     "format" : "{icon} {volume}%",
     "format-bluetooth" : "󰂯 {icon} {volume}%",
@@ -28,9 +33,10 @@
   },
   "modules-left" : [ "niri/workspaces", "niri/window" ],
   "custom/gcal" : {
-    "format" : " GCal",
+    "format" : "󰃭",
     "tooltip" : "Open Google Calendar",
-    "on-click" : "xdg-open https://calendar.google.com/calendar/u/0/r"
+    "on-click" : "xdg-open https://calendar.google.com/calendar/u/0/r",
+    "tooltip-format" : "Calendar\nINRAE OWA: https://messages.inrae.fr\nCalendar: https://messages.inrae.fr/owa/?path=/calendar"
   },
   "custom/backlight" : {
     "exec" : "~/.local/bin/waybar-brightness.clj status",
@@ -53,10 +59,8 @@
     "spacing" : 8
   },
   "clock" : {
-    "locale" : "fr_FR.UTF-8",
-    "format" : "{:%a %d %b %Y  %H:%M}",
-    "tooltip-format" : "<tt>{calendar}</tt>",
-    "on-click" : "xdg-open https://calendar.google.com/calendar/u/0/r"
+    "format" : "{:%d/%m/%Y %H:%M}",
+    "tooltip-format" : "<tt>{calendar}</tt>"
   },
   "custom/wifi" : {
     "exec" : "~/.local/bin/waybar-wifi-label.clj",
@@ -65,7 +69,13 @@
     "format" : "{text}",
     "on-click" : "nm-connection-editor"
   },
-  "modules-right" : [ "custom/dnd", "custom/keylocks", "custom/backlight", "custom/layout", "custom/wifi", "pulseaudio", "battery", "custom/bluetooth", "tray" ],
+  "custom/inrae" : {
+    "format" : "󰇰",
+    "tooltip" : "INRAE OWA Webmail & Calendar\nMail: https://messages.inrae.fr\nCalendar: https://messages.inrae.fr/owa/?path=/calendar",
+    "on-click" : "xdg-open https://messages.inrae.fr",
+    "on-click-right" : "xdg-open https://messages.inrae.fr/owa/?path=/calendar"
+  },
+  "modules-right" : [ "custom/dnd", "custom/keylocks", "custom/backlight", "custom/layout", "custom/wifi", "pulseaudio", "battery", "custom/bluetooth", "custom/inrae", "tray" ],
   "custom/bluetooth" : {
     "exec" : "/home/smuszlak/.local/bin/waybar-bt.sh status",
     "interval" : 5,
@@ -73,9 +83,10 @@
     "on-click-right" : "/home/smuszlak/.local/bin/waybar-bt.sh off"
   },
   "custom/gmail" : {
-    "format" : " Gmail",
+    "format" : "󰇰",
     "tooltip" : "Open Gmail",
-    "on-click" : "xdg-open https://mail.google.com/mail/u/0/#inbox"
+    "on-click" : "xdg-open https://mail.google.com/mail/u/0/#inbox",
+    "tooltip-format" : "Mail & INRAE OWA\nPro Mail: https://messages.inrae.fr\nPro Calendar: https://messages.inrae.fr/owa/?path=/calendar"
   },
   "height" : 30
 }
