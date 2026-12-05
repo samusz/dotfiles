@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+led_on() {
+  local pat="$1"
+  for f in /sys/class/leds/*"$pat"*/brightness; do
+    if [ -r "$f" ] && [ "$(cat "$f")" != "0" ]; then
+      return 0
+    fi
+  done
+  return 1
+}
+
+items=()
+if led_on "fn"; then
+  items+=("󰌌 Fn")
+fi
+if led_on "capslock"; then
+  items+=("󰪛 Caps")
+fi
+if led_on "numlock"; then
+  items+=("󰎠 Num")
+fi
+
+text="${items[*]}"
+printf '{"text":"%s","tooltip":"Fn / CapsLock / NumLock"}\n' "$text"

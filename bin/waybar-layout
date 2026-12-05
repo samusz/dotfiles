@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [ "${1:-}" = "next" ]; then
+  niri msg action switch-layout next >/dev/null 2>&1 || true
+fi
+
+out=$(niri msg keyboard-layouts 2>/dev/null || true)
+
+python3 - "$out" << 'PY'
+import json, re, sys
+
+raw = sys.argv[1]
+active = ""
+for line in raw.splitlines():
+    if re.match(r"^\s*\*", line):
+        active = line
+        break
+if not active:
+    for line in raw.splitlines():
+        if re.match(r"^\s*-?\s*\d+\s+", line):
+            active = line
+            break
+
+low = active.lower()
+if "french" in low or re.search(r"\bfr\b", low):
+    text, tip = "FR", "Layout: Français (clic pour changer)"
+elif "english" in low or re.search(r"\bus\b", low):
+    text, tip = "US", "Layout: English (US) — click to switch"
+else:
+    text, tip = "KEY", active.strip()
+
+print(json.dumps({"text": text, "tooltip": tip}))
+PY

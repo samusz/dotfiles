@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+ssid=$(nmcli -t -f active,ssid dev wifi 2>/dev/null | awk -F: '/^yes:/ {print $2; exit}')
+[ -z "$ssid" ] && { printf '{"text":"⚠ Disconnected","tooltip":"No active Wi-Fi"}\n'; exit 0; }
+if [ "$ssid" = "Freebox-samusz" ]; then
+  label="home"
+else
+  label="$ssid"
+fi
+printf '{"text":"  %s","tooltip":"SSID: %s"}\n' "$label" "$ssid"

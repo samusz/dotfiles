@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+min_pct=5
+step_pct=5
+action="${1:-status}"
+
+max_val=$(brightnessctl max)
+cur_val=$(brightnessctl get)
+cur_pct=$(( (cur_val * 100 + max_val / 2) / max_val ))
+
+case "$action" in
+  up)
+    target_pct=$(( cur_pct + step_pct ))
+    [ "$target_pct" -gt 100 ] && target_pct=100
+    brightnessctl set "${target_pct}%" >/dev/null
+    ;;
+  down)
+    target_pct=$(( cur_pct - step_pct ))
+    [ "$target_pct" -lt "$min_pct" ] && target_pct="$min_pct"
+    brightnessctl set "${target_pct}%" >/dev/null
+    ;;
+esac
+
+max_val=$(brightnessctl max)
+cur_val=$(brightnessctl get)
+cur_pct=$(( (cur_val * 100 + max_val / 2) / max_val ))
+
+if [ "$cur_pct" -lt 35 ]; then
+  icon="󰃞"
+elif [ "$cur_pct" -lt 70 ]; then
+  icon="󰃟"
+else
+  icon="󰃠"
+fi
+
+printf '{"text":"%s %d%%","tooltip":"Brightness: %d%% (min %d%%) — Scroll: +/-5%%, Click: +5%%, Right-click: -5%%"}\n' "$icon" "$cur_pct" "$cur_pct" "$min_pct"

@@ -65,7 +65,13 @@
     "format" : "{text}",
     "on-click" : "nm-connection-editor"
   },
-  "modules-right" : [ "custom/dnd", "custom/keylocks", "custom/backlight", "custom/layout", "custom/wifi", "pulseaudio", "battery", "tray" ],
+  "modules-right" : [ "custom/dnd", "custom/keylocks", "custom/backlight", "custom/layout", "custom/wifi", "pulseaudio", "battery", "custom/bluetooth", "tray" ],
+  "custom/bluetooth" : {
+    "exec" : "/home/smuszlak/.local/bin/waybar-bt.sh status",
+    "interval" : 5,
+    "on-click" : "/home/smuszlak/.local/bin/waybar-bt.sh open",
+    "on-click-right" : "/home/smuszlak/.local/bin/waybar-bt.sh off"
+  },
   "custom/gmail" : {
     "format" : " Gmail",
     "tooltip" : "Open Gmail",
