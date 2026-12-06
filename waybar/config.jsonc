@@ -1,92 +1,128 @@
 {
-  "niri/language" : {
-    "format" : "{}",
-    "format-en" : "🇺🇸",
-    "format-fr" : "🇫🇷"
+  "niri/language": {
+    "format": "{}",
+    "format-en": "🇺🇸",
+    "format-fr": "🇫🇷",
+    "tooltip": false
   },
-  "pulseaudio" : {
-    "format" : "{icon} {volume}%",
-    "format-bluetooth" : "󰂯 {icon} {volume}%",
-    "format-muted" : " Muted",
-    "format-icons" : [ "", "" ],
-    "scroll-step" : 5,
-    "on-click" : "pavucontrol",
-    "on-click-right" : "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-bluetooth": "󰂯 {icon} {volume}%",
+    "format-muted": " Muted",
+    "format-icons": [
+      "",
+      ""
+    ],
+    "scroll-step": 5,
+    "on-click": "pavucontrol",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
   },
-  "custom/layout" : {
-    "exec" : "~/.local/bin/waybar-layout.clj",
-    "return-type" : "json",
-    "interval" : 1,
-    "format" : "{text}",
-    "on-click" : "~/.local/bin/waybar-layout.clj next"
+  "custom/layout": {
+    "exec": "~/.local/bin/waybar-layout.clj",
+    "return-type": "json",
+    "interval": 1,
+    "format": "{text}",
+    "on-click": "~/.local/bin/waybar-layout.clj next"
   },
-  "modules-center" : [ "clock", "custom/gcal", "custom/gmail" ],
-  "custom/keylocks" : {
-    "exec" : "~/.local/bin/waybar-keylocks",
-    "return-type" : "json",
-    "interval" : 1,
-    "format" : "{text}"
+  "modules-center": [
+    "clock",
+    "custom/gcal",
+    "custom/gmail",
+    "custom/inrae"
+  ],
+  "custom/keylocks": {
+    "exec": "~/.local/bin/waybar-keylocks",
+    "return-type": "json",
+    "interval": 1,
+    "format": "{text}"
   },
-  "battery" : {
-    "format" : "{icon} {capacity}%",
-    "format-icons" : [ "", "", "", "", "" ]
+  "battery": {
+    "format": "{icon} {capacity}%",
+    "format-icons": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
   },
-  "modules-left" : [ "niri/workspaces", "niri/window" ],
-  "custom/gcal" : {
-    "format" : "󰃭",
-    "tooltip" : "Open Google Calendar",
-    "on-click" : "xdg-open https://calendar.google.com/calendar/u/0/r",
-    "tooltip-format" : "Calendar\nINRAE OWA: https://messages.inrae.fr\nCalendar: https://messages.inrae.fr/owa/?path=/calendar"
+  "modules-left": [
+    "niri/workspaces",
+    "cffi/niri-taskbar",
+    "niri/window"
+  ],
+  "custom/gcal": {
+    "format": "󰃭",
+    "tooltip": false,
+    "on-click": "xdg-open https://calendar.google.com/calendar/u/0/r"
   },
-  "custom/backlight" : {
-    "exec" : "~/.local/bin/waybar-brightness.clj status",
-    "return-type" : "json",
-    "interval" : 2,
-    "format" : "{text}"
+  "cffi/niri-taskbar": {
+    "module_path": "/home/smuszlak/.local/lib/waybar/libniri_taskbar.so"
   },
-  "layer" : "top",
-  "position" : "top",
-  "custom/dnd" : {
-    "exec" : "~/.local/bin/waybar-dnd.clj status",
-    "return-type" : "json",
-    "interval" : 2,
-    "format" : "{text}",
-    "on-click" : "~/.local/bin/waybar-dnd.clj list",
-    "on-click-right" : "~/.local/bin/waybar-dnd.clj toggle"
+  "custom/backlight": {
+    "exec": "~/.local/bin/waybar-brightness.clj status",
+    "return-type": "json",
+    "interval": 2,
+    "format": "{text}"
   },
-  "tray" : {
-    "icon-size" : 16,
-    "spacing" : 8
+  "layer": "top",
+  "position": "top",
+  "custom/dnd": {
+    "exec": "~/.local/bin/waybar-dnd.clj status",
+    "return-type": "json",
+    "interval": 2,
+    "format": "{icon}",
+    "on-click": "~/.local/bin/waybar-dnd.clj list",
+    "on-click-right": "~/.local/bin/waybar-dnd.clj toggle",
+    "format-icons": {
+      "default": "󰂚",
+      "dnd": "󰂛"
+    }
   },
-  "clock" : {
-    "format" : "{:%d/%m/%Y %H:%M}",
-    "tooltip-format" : "<tt>{calendar}</tt>"
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8
   },
-  "custom/wifi" : {
-    "exec" : "~/.local/bin/waybar-wifi-label.clj",
-    "return-type" : "json",
-    "interval" : 5,
-    "format" : "{text}",
-    "on-click" : "nm-connection-editor"
+  "clock": {
+    "format": "{:%d/%m/%Y %H:%M}",
+    "tooltip-format": "<tt>{calendar}</tt>"
   },
-  "custom/inrae" : {
-    "format" : "󰇰",
-    "tooltip" : "INRAE OWA Webmail & Calendar\nMail: https://messages.inrae.fr\nCalendar: https://messages.inrae.fr/owa/?path=/calendar",
-    "on-click" : "xdg-open https://messages.inrae.fr",
-    "on-click-right" : "xdg-open https://messages.inrae.fr/owa/?path=/calendar"
+  "custom/wifi": {
+    "exec": "~/.local/bin/waybar-wifi-label.clj",
+    "return-type": "json",
+    "interval": 5,
+    "format": "{text}",
+    "on-click": "nm-connection-editor"
   },
-  "modules-right" : [ "custom/dnd", "custom/keylocks", "custom/backlight", "custom/layout", "custom/wifi", "pulseaudio", "battery", "custom/bluetooth", "custom/inrae", "tray" ],
-  "custom/bluetooth" : {
-    "exec" : "/home/smuszlak/.local/bin/waybar-bt.sh status",
-    "interval" : 5,
-    "on-click" : "/home/smuszlak/.local/bin/waybar-bt.sh open",
-    "on-click-right" : "/home/smuszlak/.local/bin/waybar-bt.sh off"
+  "custom/inrae": {
+    "format": "󰇰",
+    "tooltip": "INRAE Webmail: https://messagerie.inrae.fr/",
+    "on-click": "xdg-open https://messagerie.inrae.fr/"
   },
-  "custom/gmail" : {
-    "format" : "󰇰",
-    "tooltip" : "Open Gmail",
-    "on-click" : "xdg-open https://mail.google.com/mail/u/0/#inbox",
-    "tooltip-format" : "Mail & INRAE OWA\nPro Mail: https://messages.inrae.fr\nPro Calendar: https://messages.inrae.fr/owa/?path=/calendar"
+  "modules-right": [
+    "custom/dnd",
+    "custom/keylocks",
+    "custom/backlight",
+    "custom/layout",
+    "custom/wifi",
+    "pulseaudio",
+    "battery",
+    "custom/bluetooth",
+    "tray",
+    "custom/inrae"
+  ],
+  "custom/bluetooth": {
+    "exec": "/home/smuszlak/.local/bin/waybar-bt.sh waybar",
+    "return-type": "json",
+    "interval": 5,
+    "tooltip": true,
+    "on-click": "/home/smuszlak/.local/bin/waybar-bt.sh open",
+    "on-click-right": "/home/smuszlak/.local/bin/waybar-bt.sh off"
   },
-  "height" : 30
+  "custom/gmail": {
+    "format": "󰇰",
+    "tooltip": false,
+    "on-click": "xdg-open https://mail.google.com/mail/u/0/#inbox"
+  },
+  "height": 30
 }

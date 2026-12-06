@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-action="${1:-status}"
+action="${1:-waybar}"
 
-launch_overskride() {
+launch_bt_gui() {
 if command -v overskride >/dev/null 2>&1; then
 setsid overskride >/tmp/overskride.log 2>&1 < /dev/null &
 elif flatpak info io.github.kaii_lb.Overskride >/dev/null 2>&1; then
@@ -13,9 +13,17 @@ setsid ghostty -e bluetoothctl >/dev/null 2>&1 < /dev/null &
 fi
 }
 
+powered_state() {
+bluetoothctl show 2>/dev/null | awk '/Powered:/ {print $2}' || true
+}
+
+connected_devices() {
+bluetoothctl devices Connected 2>/dev/null | cut -d' ' -f3- | paste -sd ', ' - || true
+}
+
 case "$action" in
 open)
-launch_overskride
+launch_bt_gui
 ;;
 off)
 setsid -f bluetoothctl power off >/dev/null 2>&1 || true
@@ -24,6 +32,16 @@ on)
 setsid -f bluetoothctl power on >/dev/null 2>&1 || true
 ;;
 *)
-bluetoothctl show | awk '/Powered:/ {print $2}' || true
+pwr="$(powered_state)"
+devs="$(connected_devices)"
+if [ "$pwr" = "yes" ]; then
+  if [ -n "$devs" ]; then
+    printf '{"text":"󰂱","tooltip":"Bluetooth connected: %s (click for Overskride)"}\n' "$devs"
+  else
+    printf '{"text":"󰂯","tooltip":"Bluetooth on (click for Overskride)"}\n'
+  fi
+else
+  printf '{"text":"󰂲","tooltip":"Bluetooth off (right-click or use Overskride to enable)"}\n'
+fi
 ;;
 esac
