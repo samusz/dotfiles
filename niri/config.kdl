@@ -47,14 +47,15 @@ spawn-at-startup "waybar"
 spawn-at-startup "/home/smuszlak/.local/bin/niri-idle"
 spawn-at-startup "mako"
 spawn-at-startup "blueman-applet"
-spawn-at-startup "ghostty"
+spawn-at-startup "tilix"
 spawn-at-startup "swaybg" "-i" "/home/smuszlak/dotfiles/wallpapers/HouseInTheWoods-AoT.png" "-m" "fill"
 
 binds {
+    Delete { switch-layout "next"; }
     Mod+Shift+N { spawn "/home/smuszlak/.local/bin/niri-notify" "toggle"; }
     Mod+Shift+Slash { show-hotkey-overlay; }
 
-    Mod+Return { spawn "ghostty"; }
+    Mod+Return { spawn "tilix"; }
     Mod+D { spawn "wofi" "--show" "drun"; }
 
     XF86MonBrightnessDown allow-when-locked=true { spawn "/home/smuszlak/.local/bin/waybar-brightness.clj" "down"; }
