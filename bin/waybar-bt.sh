@@ -36,12 +36,12 @@ pwr="$(powered_state)"
 devs="$(connected_devices)"
 if [ "$pwr" = "yes" ]; then
   if [ -n "$devs" ]; then
-    printf '{"text":"󰂱","tooltip":"Bluetooth connected: %s (click for Overskride)"}\n' "$devs"
+    printf '{"text":" 󰂱 ","tooltip":"Bluetooth connected: %s (click for Overskride)"}\n' "$devs"
   else
-    printf '{"text":"󰂯","tooltip":"Bluetooth on (click for Overskride)"}\n'
+    printf '{"text":" 󰂯 ","tooltip":"Bluetooth on (click for Overskride)"}\n'
   fi
 else
-  printf '{"text":"󰂲","tooltip":"Bluetooth off (right-click or use Overskride to enable)"}\n'
+  printf '{"text":" 󰂲 ","tooltip":"Bluetooth off (right-click or use Overskride to enable)"}\n'
 fi
 ;;
 esac

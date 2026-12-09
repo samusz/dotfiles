@@ -44,7 +44,8 @@
       "",
       "",
       ""
-    ]
+    ],
+    "bat": "BAT0"
   },
   "modules-left": [
     "niri/workspaces",
@@ -106,9 +107,8 @@
     "custom/layout",
     "custom/wifi",
     "pulseaudio",
-    "battery",
-    "custom/bluetooth",
-    "custom/inrae"
+    "custom/battery",
+    "custom/bluetooth"
   ],
   "custom/bluetooth": {
     "exec": "/home/smuszlak/.local/bin/waybar-bt.sh waybar",
@@ -123,5 +123,12 @@
     "tooltip": false,
     "on-click": "xdg-open https://mail.google.com/mail/u/0/#inbox"
   },
-  "height": 30
+  "height": 30,
+  "custom/battery": {
+    "exec": "/home/smuszlak/.local/bin/waybar-battery.sh",
+    "return-type": "json",
+    "interval": 10,
+    "format": "{text}",
+    "tooltip": true
+  }
 }

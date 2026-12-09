@@ -50,3 +50,14 @@ window#waybar {
   color: #16a34a;
   padding: 0 6px;
 }
+
+#battery.critical,
+#custom-battery.critical {
+  color: #ef4444;
+  font-weight: 700;
+}
+
+#custom-bluetooth {
+  padding: 0 8px;
+  margin: 0 4px;
+}
