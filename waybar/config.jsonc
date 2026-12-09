@@ -108,7 +108,6 @@
     "pulseaudio",
     "battery",
     "custom/bluetooth",
-    "tray",
     "custom/inrae"
   ],
   "custom/bluetooth": {
