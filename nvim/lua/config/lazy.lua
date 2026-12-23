@@ -2,7 +2,7 @@
 -- Last update: 2026-12-23
 -- Author:      smuszlak
 -- License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
--- Changes:     Configure lazy.nvim plugin manager and LazyVim imports.
+-- Changes:     Configuration/script in nvim/lua/config/lazy.lua.
 
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not (vim.uv or vim.loop).fs_stat(lazypath) then

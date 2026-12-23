@@ -1,3 +1,9 @@
+-- File:        nvim/lua/plugins/example.lua
+-- Last update: 2026-12-23
+-- Author:      smuszlak
+-- License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+-- Changes:     Configuration/script in nvim/lua/plugins/example.lua.
+
 -- since this is just an example spec, don't actually load anything here and return an empty spec
 -- stylua: ignore
 if true then return {} end

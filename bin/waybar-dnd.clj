@@ -1,4 +1,10 @@
 #!/usr/bin/env bb
+;; File:        bin/waybar-dnd.clj
+;; Last update: 2026-12-23
+;; Author:      smuszlak
+;; License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+;; Changes:     Do-not-disturb status, list, and toggle for Waybar.
+
 (ns waybar-dnd
   (:require [cheshire.core :as json]
             [clojure.java.io :as io]

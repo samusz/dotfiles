@@ -1,4 +1,10 @@
 #!/usr/bin/env bb
+;; File:        bin/waybar-wifi-label.clj
+;; Last update: 2026-12-23
+;; Author:      smuszlak
+;; License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+;; Changes:     Configuration/script in bin/waybar-wifi-label.clj.
+
 (ns waybar-wifi-label
   (:require [cheshire.core :as json]
             [clojure.java.shell :as sh]

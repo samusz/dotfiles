@@ -1,4 +1,10 @@
 #!/usr/bin/env bb
+;; File:        bin/waybar-brightness.clj
+;; Last update: 2026-12-23
+;; Author:      smuszlak
+;; License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+;; Changes:     Adjust screen brightness while enforcing a 5% floor.
+
 (ns waybar-brightness
   (:require [cheshire.core :as json]
             [clojure.java.shell :as sh]

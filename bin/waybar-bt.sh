@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# File:        bin/waybar-bt.sh
+# Last update: 2026-12-23
+# Author:      smuszlak
+# License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+# Changes:     Bluetooth status and GUI launcher for Waybar.
+
 set -euo pipefail
 
 action="${1:-waybar}"

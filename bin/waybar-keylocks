@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# File:        bin/waybar-keylocks
+# Last update: 2026-12-23
+# Author:      smuszlak
+# License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+# Changes:     Report Fn, CapsLock, and NumLock LED states.
+
 led_on() {
   local pat="$1"
   for f in /sys/class/leds/*"$pat"*/brightness; do

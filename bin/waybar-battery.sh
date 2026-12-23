@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# File:        bin/waybar-battery.sh
+# Last update: 2026-12-23
+# Author:      smuszlak
+# License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+# Changes:     Configuration/script in bin/waybar-battery.sh.
+
 set -u
 
 bat_dir="/sys/class/power_supply/BAT0"

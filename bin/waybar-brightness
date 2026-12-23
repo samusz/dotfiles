@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# File:        bin/waybar-brightness
+# Last update: 2026-12-23
+# Author:      smuszlak
+# License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+# Changes:     Configuration/script in bin/waybar-brightness.
+
 set -euo pipefail
 
 min_pct=5

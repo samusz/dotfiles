@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# File:        bin/waybar-wifi-label
+# Last update: 2026-12-23
+# Author:      smuszlak
+# License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+# Changes:     Format active Wi-Fi SSID for Waybar.
+
 ssid=$(nmcli -t -f active,ssid dev wifi 2>/dev/null | awk -F: '/^yes:/ {print $2; exit}')
 [ -z "$ssid" ] && { printf '{"text":"⚠ Disconnected","tooltip":"No active Wi-Fi"}\n'; exit 0; }
 if [ "$ssid" = "Freebox-samusz" ]; then

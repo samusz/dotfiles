@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# File:        bin/waybar-layout
+# Last update: 2026-12-23
+# Author:      smuszlak
+# License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+# Changes:     Configuration/script in bin/waybar-layout.
+
 set -euo pipefail
 
 if [ "${1:-}" = "next" ]; then

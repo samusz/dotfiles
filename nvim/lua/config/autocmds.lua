@@ -2,7 +2,7 @@
 -- Last update: 2026-12-23
 -- Author:      smuszlak
 -- License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
--- Changes:     User Neovim autocommands layered on top of LazyVim defaults.
+-- Changes:     Configuration/script in nvim/lua/config/autocmds.lua.
 
 -- Autocmds are automatically loaded on the VeryLazy event
 -- Default autocmds that are always set: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/autocmds.lua

@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# File:        bin/niri-shot
+# Last update: 2026-12-23
+# Author:      smuszlak
+# License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+# Changes:     Capture Niri screenshots with mako notifications.
+
 set -euo pipefail
 
 mode="${1:-interactive}"

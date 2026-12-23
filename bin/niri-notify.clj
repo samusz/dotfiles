@@ -1,4 +1,10 @@
 #!/usr/bin/env bb
+;; File:        bin/niri-notify.clj
+;; Last update: 2026-12-23
+;; Author:      smuszlak
+;; License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+;; Changes:     Babashka helper for Niri notification actions.
+
 (ns niri-notify
   (:require [clojure.java.io :as io]
             [clojure.java.shell :as sh]))

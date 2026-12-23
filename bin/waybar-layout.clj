@@ -1,4 +1,10 @@
 #!/usr/bin/env bb
+;; File:        bin/waybar-layout.clj
+;; Last update: 2026-12-23
+;; Author:      smuszlak
+;; License:     CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+;; Changes:     Display and cycle active Niri keyboard layout.
+
 (ns waybar-layout
   (:require [cheshire.core :as json]
             [clojure.java.shell :as sh]
