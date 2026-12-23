@@ -12,22 +12,37 @@ input {
     focus-follows-mouse max-scroll-amount="0%"
 }
 
+// Home monitors
 output "Philips Consumer Electronics Company 220S4L AU51450001187" {
     mode "1680x1050@59.883"
     scale 1.0
-    position x=0 y=0
+    position x=0 y=360
 }
 
 output "Dell Inc. DELL P2719HC GHZDPS2" {
     mode "1920x1080@60.000"
     scale 1.0
-    position x=1680 y=0
+    position x=1680 y=360
 }
 
+// Work monitors (U2422H left, U2518D right; bottom-aligned at y=1440)
+output "Dell Inc. DELL U2422H CMZYRP3" {
+    mode "1920x1080@60.000"
+    scale 1.0
+    position x=720 y=360
+}
+
+output "Dell Inc. DELL U2518D 3C4YP02S139L" {
+    mode "2560x1440@59.951"
+    scale 1.0
+    position x=2640 y=0
+}
+
+// Laptop display (under P2719HC at home, centered under both Dells at work)
 output "eDP-1" {
     mode "1920x1080@59.999"
     scale 1.0
-    position x=1680 y=1080
+    position x=1680 y=1440
 }
 
 layout {
@@ -51,7 +66,7 @@ spawn-at-startup "tilix"
 spawn-at-startup "swaybg" "-i" "/home/smuszlak/dotfiles/wallpapers/HouseInTheWoods-AoT.png" "-m" "fill"
 
 binds {
-    Delete { switch-layout "next"; }
+    Mod+Delete { switch-layout "next"; }
     Mod+Shift+N { spawn "/home/smuszlak/.local/bin/niri-notify" "toggle"; }
     Mod+Shift+Slash { show-hotkey-overlay; }
 
@@ -121,26 +136,4 @@ switch-events {
 
 cursor {
     hide-when-typing
-}
-
-
-
-
-// Explicit home dock & laptop output layout
-output "DP-6" {
-mode "1680x1050@59.883"
-scale 1.0
-position x=0 y=0
-}
-
-output "DP-4" {
-mode "1920x1080@60.000"
-scale 1.0
-position x=1680 y=0
-}
-
-output "eDP-1" {
-mode "1920x1080@59.999"
-scale 1.0
-position x=1680 y=1080
 }
