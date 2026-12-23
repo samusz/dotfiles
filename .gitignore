@@ -19,3 +19,7 @@ history
 
 # Neovim caches & state
 nvim/.netrwhist
+
+# Neovim / LazyVim transient files
+nvim/.netrwhist
+nvim/lazy-lock.json
